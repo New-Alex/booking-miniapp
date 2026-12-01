@@ -35,3 +35,7 @@ For browser acceptance, make Playwright 1.62.1 available to Node and install Goo
 ## Production scope
 
 A commissioned version can add authenticated owner access, shared booking storage with server-side conflict checks, bot notifications, reminders and Google Calendar or Sheets integration. The demo has no checkout or payment integration.
+
+## AD Build Log
+
+Follow [AD Build Log on Telegram](https://t.me/domnichev_build) for project updates on software development, automation and analytics. Share what you are building or suggest an improvement in the channel comments.
