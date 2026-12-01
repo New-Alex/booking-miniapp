@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Northline Studio · Appointments</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="masthead">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">N</span><span>Northline Studio<small id="studio-type">Hair &amp; grooming</small></span></div>
+      <div class="header-tools">
+      <nav aria-label="Demo views">
+        <button type="button" data-view="book">Book</button>
+        <button type="button" data-view="mine">My bookings</button>
+        <button type="button" data-view="owner">Owner view</button>
+      </nav>
+      <label class="language-picker"><span class="sr-only" id="language-label">Language</span>
+        <select id="language" aria-labelledby="language-label">
+          <option value="en" lang="en">English</option>
+          <option value="ru" lang="ru">Русский</option>
+          <option value="de" lang="de">Deutsch</option>
+        </select>
+      </label>
+      </div>
+    </header>
+    <main id="app"></main>
+    <footer id="demo-footer">Interactive demo · Use sample details. Bookings stay in this browser.</footer>
+  </div>
+  <div id="announcement" class="sr-only" role="status"></div>
+  <noscript><p>This demo requires JavaScript.</p></noscript>
+</body>
+</html>
